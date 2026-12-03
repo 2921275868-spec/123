@@ -1,6 +1,3 @@
-yaml
-
-
 name: build-apk
 
 on:
